@@ -1,0 +1,19 @@
+{
+  "name": "stockmaster",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "nuxt": "^3.12.0",
+    "@nuxt/devtools": "latest"
+  },
+  "dependencies": {
+    "unstorage": "^1.10.0"
+  }
+}
